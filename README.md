@@ -12,7 +12,7 @@
 
 This project is an interactive data dashboard designed to visualize and analyze personal activity data from [Strava](https://www.strava.com/). Built using Python, it leverages the Strava API to fetch athlete activities, processes the data using Pandas, and presents insights through an interactive Jupyter Notebook.
 
-**Goal:** To provide a powerful, private, and user-friendly interface for athletes to "talk" to their data using simple commands and local AI.
+**Goal:** To provide a private, and user-friendly interface for athletes to "talk" to their data using simple commands and local AI.
 
 ## ✨ Key Features
 
