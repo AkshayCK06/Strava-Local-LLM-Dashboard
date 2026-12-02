@@ -8,13 +8,13 @@
 
 ---
 
-## 📖 Project Overview
+## Project Overview
 
 This project is an interactive data dashboard designed to visualize and analyze personal activity data from [Strava](https://www.strava.com/). Built using Python, it leverages the Strava API to fetch athlete activities, processes the data using Pandas, and presents insights through an interactive Jupyter Notebook.
 
 **Goal:** To provide a private, and user-friendly interface for athletes to "talk" to their data using simple commands and local AI.
 
-## ✨ Key Features
+## Key Features
 
 - **Secure, In-Notebook Authentication:** A simplified OAuth 2.0 flow that runs entirely within the Jupyter Notebook.
 - **Smart Command Interface (`strava`):**
@@ -36,7 +36,7 @@ This project is an interactive data dashboard designed to visualize and analyze 
   - Route maps, trend lines, comparison bars, and activity-type donuts.
   - Intuitive graphs where "up" always means "better" (e.g., Pace charts are automatically inverted).
 
-## 🛠️ Technology Stack
+## Technology Stack
 
 - **Language:** Python 3.9+
 - **Data Processing:** Pandas, NumPy
@@ -67,7 +67,7 @@ MBDIA25_CS_StravaDashboard/
 └── requirements.txt        # Python dependencies
 ```
 
-## 🚀 Quick Start Guide
+## Quick Start Guide
 
 ### 1. Prerequisites
 - Python 3.9 or higher installed.
@@ -101,7 +101,7 @@ Inside the notebook, select the **venv** kernel and run the initialization cells
 
 ---
 
-## 🤖 Setting up the AI Assistant (`strava.ask`)
+## Setting up the AI Assistant (`strava.ask`)
 
 The dashboard includes a local AI coach that uses Ollama to analyze your data privately.
 
@@ -120,7 +120,7 @@ Ensure Ollama is running in the background. Usually, it starts automatically, bu
 ollama serve
 ```
 
-### ⚡ Lite Mode (Optional)
+### Lite Mode (Optional)
 If `mistral-nemo` is too slow or you have limited RAM (under 8GB), you can use a lighter model like `llama3.2`.
 
 1. **Pull the lighter model:**
@@ -142,24 +142,24 @@ strava.ask("Give me a summary of my most active week.")
 
 ---
 
-## 👥 Division of Work
+## Division of Work
 
 ### Backend Developer
-- ✅ OAuth authentication & API integration
-- ✅ Data caching & Lifecycle management
-- ✅ Metric enrichment & Auto-translation logic
-- ✅ Ollama AI Assistant integration
+- OAuth authentication & API integration
+- Data caching & Lifecycle management
+- Metric enrichment & Auto-translation logic
+- Ollama AI Assistant integration
 
 ### Frontend Developer
-- ✅ Interactive Notebook Dashboard UI
-- ✅ Smart Command Interface (`analyst.py`)
-- ✅ Plotly visualizations & Folium Map integration
-- ✅ Comparative Performance Analysis
+- Interactive Notebook Dashboard UI
+- Smart Command Interface (`analyst.py`)
+- Plotly visualizations & Folium Map integration
+- Comparative Performance Analysis
 
-## 📚 Documentation
+## Documentation
 - [Smart Commands Guide](SMART_COMMANDS_GUIDE.md): Reference for all available dashboard commands.
 - [Requirements](docs/reqdoc.md): Functional and technical requirements.
 - [Presentation Notes](docs/pptnotes.md): Notes for the project presentation.
 
-## 📄 License
+## License
 This project is created for educational purposes as part of the MBDIA curriculum.
