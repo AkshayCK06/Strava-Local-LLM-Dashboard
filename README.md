@@ -1,8 +1,8 @@
 # Strava Data Dashboard 
 
-**Course:** Computer Science (CS)  
-**Program:** Master of Business Development, Innovation and Administration (MBDIA WS25)  
-**Institution:** Hochschule Emden/Leer  
+**Course:** Computer Science (CS WinterSem25)  
+**Program:** Masters of Engg. in Business Intelligence and Data Analytics (MBIDA)  
+**Institution:** Hochschule Emden/Leer, Germany
 **Authors:** Siddhanth Sharma(7027189) and Akshay Chandrashekar Kashyap(7027188)
 
 
